@@ -22,4 +22,10 @@ MAKEFUN_OUTPUT_DIR=/tmp/printer-out node --experimental-strip-types main.ts
 
 The finalized text is 165 characters. With its single trailing LF newline, `entry.txt` is 166 UTF-8 bytes.
 
+Two local runs produced the same SHA-256, including the trailing newline:
+
+```text
+a08c9ea777122e331c1f9db334a38c5048da8d045e5063c5982d8ca8f9e481ac
+```
+
 > PAPER JAM? You loaded me crooked, hit print 40 times, then thumped me. My official response is attached: three copies, all blank. I file my complaints in triplicate.
