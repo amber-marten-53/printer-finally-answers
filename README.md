@@ -14,6 +14,12 @@ Run with Node.js 22.18 or later:
 node main.ts
 ```
 
-The program writes the entry to `/output/entry.txt`. Set `MAKEFUN_OUTPUT_DIR` to use another output directory.
+The program uses only Node.js built-in modules and writes the entry to `/output/entry.txt`. Set `MAKEFUN_OUTPUT_DIR` to use another output directory. For a local run:
+
+```sh
+MAKEFUN_OUTPUT_DIR=/tmp/printer-out node --experimental-strip-types main.ts
+```
+
+The finalized text is 165 characters. With its single trailing LF newline, `entry.txt` is 166 UTF-8 bytes.
 
 > PAPER JAM? You loaded me crooked, hit print 40 times, then thumped me. My official response is attached: three copies, all blank. I file my complaints in triplicate.
